@@ -1,0 +1,189 @@
+csvbase_row_id,iso3,country,continent,population,GNI
+3,BMU,Bermuda,North America,67837,106140
+4,NOR,Norway,Europe,4676305,103630
+5,QAT,Qatar,Asia,833285,92200
+6,CHE,Switzerland,Europe,7604467,88120
+7,MAC,"Macao SAR, China",Asia,559846,76270
+8,LUX,Luxembourg,Europe,491775,75990
+10,AUS,Australia,Oceania,21262641,64540
+11,SWE,Sweden,Europe,9059651,61610
+12,DNK,Denmark,Europe,5500510,61310
+14,USA,United States,North America,313973000,55200
+15,SGP,Singapore,Asia,4657542,55150
+18,NLD,Netherlands,Europe,16715999,51890
+19,CAN,Canada,North America,33487208,51630
+20,AUT,Austria,Europe,8210281,49670
+21,KWT,Kuwait,Asia,2691158,49300
+22,FIN,Finland,Europe,5250275,48420
+23,DEU,Germany,Europe,82329758,47640
+24,ISL,Iceland,Europe,306694,46350
+25,BEL,Belgium,Europe,10414336,47260
+26,IRL,Ireland,Europe,4203200,46550
+27,ARE,United Arab Emirates,Asia,4798491,44600
+28,GBR,United Kingdom,Europe,62262000,43430
+29,FRA,France,Europe,64057792,42960
+30,JPN,Japan,Asia,127078679,42000
+31,ADO,Andorra,Europe,79218,43270
+32,NZL,New Zealand,Oceania,4213418,41070
+33,HKG,"Hong Kong SAR, China",Asia,7061200,40320
+34,BRN,Brunei Darussalam,Asia,388190,37320
+35,ISR,Israel,Asia,7233701,35320
+36,ITA,Italy,Europe,58126212,34270
+37,ESP,Spain,Europe,40525002,29440
+38,KOR,"Korea, Rep.",Asia,48508972,27090
+39,CYP,Cyprus,Asia,531640,26370
+40,SAU,Saudi Arabia,Asia,28686633,25140
+41,SVN,Slovenia,Europe,2005692,23580
+42,GRC,Greece,Europe,10737428,22680
+43,PRT,Portugal,Europe,10707924,21360
+44,BHR,Bahrain,Asia,727785,21060
+45,BHS,"Bahamas, The",North America,309156,20980
+46,MLT,Malta,Europe,405165,21000
+47,TTO,Trinidad and Tobago,North America,1310000,20070
+48,PRI,Puerto Rico,North America,3971020,19310
+49,EST,Estonia,Europe,1299371,19030
+50,CZE,Czech Republic,Europe,10211904,18370
+51,OMN,Oman,Asia,3418085,16870
+52,SVK,Slovak Republic,Europe,5463046,17750
+53,URY,Uruguay,South America,3494382,16350
+54,LTU,Lithuania,Europe,3555179,15430
+55,LVA,Latvia,Europe,2231503,15280
+56,BRB,Barbados,North America,284589,15310
+57,KNA,St. Kitts and Nevis,North America,40131,14920
+58,CHL,Chile,South America,16601707,14910
+59,SYC,Seychelles,Seven seas (open ocean),87476,14100
+60,POL,Poland,Europe,38482919,13690
+61,ARG,Argentina,South America,40913584,13480
+62,HUN,Hungary,Europe,9905596,13340
+63,ATG,Antigua and Barbuda,North America,85632,13300
+64,RUS,Russian Federation,Europe,140041247,13220
+65,HRV,Croatia,Europe,4489409,12980
+66,VEN,"Venezuela, RB",South America,26814843,12500
+67,KAZ,Kazakhstan,Asia,15399437,11850
+68,BRA,Brazil,South America,198739269,11530
+69,PAN,Panama,North America,3360474,11130
+70,MYS,Malaysia,Asia,25715819,11120
+71,PLW,Palau,Oceania,20796,11110
+72,TUR,Turkey,Asia,76805524,10830
+73,GNQ,Equatorial Guinea,Africa,650702,10210
+74,CRI,Costa Rica,North America,4253877,10120
+75,LBN,Lebanon,Asia,4017095,10030
+76,SUR,Suriname,South America,481267,9950
+77,MEX,Mexico,North America,111211789,9870
+78,GAB,Gabon,Africa,1514993,9720
+79,MUS,Mauritius,Seven seas (open ocean),1284264,9630
+80,ROU,Romania,Europe,22215421,9520
+81,TKM,Turkmenistan,Asia,4884887,8020
+82,COL,Colombia,South America,45644023,7970
+83,GRD,Grenada,North America,90739,7910
+84,LBY,Libya,Africa,6310434,7820
+85,BGR,Bulgaria,Europe,7204687,7620
+86,AZE,Azerbaijan,Asia,8238672,7590
+87,CHN,China,Asia,1338612970,7400
+88,BLR,Belarus,Europe,9648533,7340
+89,MNE,Montenegro,Europe,672180,7320
+90,LCA,St. Lucia,North America,160267,7260
+91,BWA,Botswana,Africa,1990876,7240
+92,DMA,Dominica,North America,72660,6930
+93,ZAF,South Africa,Africa,49052489,6800
+94,VCT,St. Vincent and the Grenadines,North America,104574,6610
+95,IRQ,Iraq,Asia,31129225,6500
+96,MDV,Maldives,Seven seas (open ocean),396334,6410
+97,PER,Peru,South America,29546963,6360
+98,IRN,"Iran, Islamic Rep.",Asia,66429284,7120
+99,ECU,Ecuador,South America,14573101,6090
+100,DOM,Dominican Republic,North America,9650054,6040
+101,SRB,Serbia,Europe,7379339,5820
+102,THA,Thailand,Asia,65905410,5780
+103,TUV,Tuvalu,Oceania,10640,5720
+104,NAM,Namibia,Africa,2108665,5630
+105,DZA,Algeria,Africa,34178188,5490
+106,JOR,Jordan,Asia,6342948,5160
+107,JAM,Jamaica,North America,2825928,5150
+108,MKD,"Macedonia, FYR",Europe,2066718,5150
+109,FJI,Fiji,Oceania,944720,4870
+110,BIH,Bosnia and Herzegovina,Europe,4613414,4760
+111,BLZ,Belize,North America,307899,4350
+112,ALB,Albania,Europe,3639453,4450
+113,PRY,Paraguay,South America,6995655,4400
+114,MHL,Marshall Islands,Oceania,64522,4390
+115,MNG,Mongolia,Asia,3041142,4280
+116,TON,Tonga,Oceania,120898,4260
+117,TUN,Tunisia,Africa,10486339,4230
+118,WSM,Samoa,Oceania,219998,4060
+119,ARM,Armenia,Asia,2967004,4020
+120,KSV,Kosovo,Europe,1859203,3990
+121,GUY,Guyana,South America,772298,3940
+122,SLV,El Salvador,North America,7185218,3920
+123,GEO,Georgia,Asia,4615807,3720
+124,IDN,Indonesia,Asia,240271522,3630
+125,UKR,Ukraine,Europe,45700395,3560
+126,SWZ,Swaziland,Africa,1123913,3550
+127,PHL,Philippines,Asia,97976603,3500
+128,LKA,Sri Lanka,Asia,21324791,3460
+129,CPV,Cabo Verde,Africa,429474,3450
+130,GTM,Guatemala,North America,13276517,3430
+131,FSM,"Micronesia, Fed. Sts.",Oceania,107434,3200
+132,VUT,Vanuatu,Oceania,218519,3160
+133,MAR,Morocco,Africa,34859364,3070
+134,WBG,West Bank and Gaza,Asia,4550368,3060
+135,EGY,"Egypt, Arab Rep.",Africa,83082869,3050
+136,NGA,Nigeria,Africa,149229090,2970
+137,KIR,Kiribati,Oceania,112850,2950
+138,BOL,Bolivia,South America,9775246,2870
+139,COG,"Congo, Rep.",Africa,4012809,2720
+140,TMP,Timor-Leste,Asia,1201542,2680
+141,MDA,Moldova,Europe,4320748,2560
+142,BTN,Bhutan,Asia,691141,2370
+143,HND,Honduras,North America,7792854,2270
+144,PNG,Papua New Guinea,Oceania,6057263,2240
+145,UZB,Uzbekistan,Asia,27606007,2090
+146,VNM,Vietnam,Asia,86967524,1890
+147,NIC,Nicaragua,North America,5891199,1870
+148,SLB,Solomon Islands,Oceania,595613,1830
+149,SDN,Sudan,Africa,25946220,1710
+150,ZMB,Zambia,Africa,11862740,1680
+151,STP,Sao Tome and Principe,Africa,212679,1670
+152,LAO,Lao PDR,Asia,6834942,1660
+153,GHA,Ghana,Africa,23832495,1590
+154,IND,India,Asia,1166079220,1570
+155,CIV,Cote d'Ivoire,Africa,20617068,1450
+156,PAK,Pakistan,Asia,176242949,1400
+157,YEM,"Yemen, Rep.",Asia,23822783,1300
+158,CMR,Cameroon,Africa,18879301,1350
+159,LSO,Lesotho,Africa,2130819,1330
+160,KEN,Kenya,Africa,39002772,1290
+161,MRT,Mauritania,Africa,3129486,1270
+162,MMR,Myanmar,Asia,48137741,1270
+163,KGZ,Kyrgyz Republic,Asia,5431747,1250
+164,BGD,Bangladesh,Asia,156050883,1080
+165,TJK,Tajikistan,Asia,7349145,1080
+166,SEN,Senegal,Africa,13711597,1050
+167,KHM,Cambodia,Asia,14494293,1020
+168,TCD,Chad,Africa,10329208,980
+169,SSD,South Sudan,Africa,10625176,970
+170,TZA,Tanzania,Africa,41048532,920
+171,BEN,Benin,Africa,8791832,890
+172,ZWE,Zimbabwe,Africa,12619600,840
+173,HTI,Haiti,North America,9035536,820
+174,COM,Comoros,Africa,752438,790
+175,NPL,Nepal,Asia,28563377,730
+176,BFA,Burkina Faso,Africa,15746232,700
+177,RWA,Rwanda,Africa,10473282,700
+178,SLE,Sierra Leone,Africa,6440053,700
+179,AFG,Afghanistan,Asia,28400000,680
+180,UGA,Uganda,Africa,32369558,670
+181,MLI,Mali,Africa,12666987,650
+182,MOZ,Mozambique,Africa,21669278,600
+183,TGO,Togo,Africa,6019877,570
+184,ETH,Ethiopia,Africa,85237338,550
+185,GNB,Guinea-Bissau,Africa,1533964,550
+186,GIN,Guinea,Africa,10057975,470
+187,GMB,"Gambia, The",Africa,1782893,500
+188,MDG,Madagascar,Africa,20653556,440
+189,NER,Niger,Africa,15306252,410
+190,COD,"Congo, Dem. Rep.",Africa,68692542,380
+191,LBR,Liberia,Africa,3441790,370
+192,CAF,Central African Republic,Africa,4511488,320
+193,BDI,Burundi,Africa,8988091,270
+194,MWI,Malawi,Africa,14268711,250
